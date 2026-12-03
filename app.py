@@ -265,7 +265,7 @@ def popup_belum_ada_file():
 
 @st.cache_resource
 def load_my_model():
-    return tf.keras.models.load_model('model_penyakit_padi.keras')
+    return tf.keras.models.load_model('models/model_penyakit_padi.keras')
 
 
 model = None
